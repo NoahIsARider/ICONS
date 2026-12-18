@@ -1,4 +1,5 @@
-# Record Label Rivals
+# ICONS
+<img width="2243" height="701" alt="Vintage Hollywood Icons Concert Stage" src="https://github.com/user-attachments/assets/55fa540e-b3fe-42b1-9f7a-500ca2e112c7" />
 
 A playable, English-language record label strategy game for 2–4 labels. The source also includes two expansions: **Actor Agency Rivals** and **Debut Night**. Play with friends on one device, or play solo against computer labels. No account or online service is required. Progress saves automatically.
 
